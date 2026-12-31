@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{URL}}posts"
+method: POST
+headers:
+  Authorization: "{{bearer_token_16nh}}"
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\" : \"teri mummy meri ho ja\",\r
+
+    \    \"content\" : \"i mama chess\",\r
+
+    \    \"published\" : true\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 1000

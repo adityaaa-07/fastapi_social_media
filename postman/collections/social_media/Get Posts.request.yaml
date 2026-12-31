@@ -1,0 +1,24 @@
+$kind: http-request
+description: ""
+url: "{{URL}}posts"
+method: GET
+headers:
+  Authorization: "{{bearer_token_16nh}}"
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\" : \"im learning dawg2\",\r
+
+    \    \"content\" : \"whats the next step?\",\r
+
+    \    \"published\" : false,\r
+
+    \    \"rating\" : 4\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 2000

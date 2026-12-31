@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{URL}}users"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\" : \"hilol@gmail.com\",\r
+
+    \    \"password\": \"larp\"\r
+
+    \r
+
+    }"
+order: 5277

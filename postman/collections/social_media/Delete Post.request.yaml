@@ -1,0 +1,11 @@
+$kind: http-request
+description: ""
+url: "{{URL}}posts/12"
+method: DELETE
+headers:
+  Authorization: "{{bearer_token_0aav}}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 3277

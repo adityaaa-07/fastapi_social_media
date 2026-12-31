@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{URL}}posts/4"
+method: PUT
+headers:
+  Authorization: "{{bearer_token_0aav}}"
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\" : \"LARP\",\r
+
+    \    \"content\" : \"i larp chess\",\r
+
+    \    \"published\" : false\r
+
+    \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 4277

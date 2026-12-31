@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{URL}}posts/6"
+method: GET
+headers:
+  Authorization: "{{bearer_token_0aav}}"
+auth:
+  type: bearer
+  credentials:
+    token: "{{JWT}}"
+order: 3000
